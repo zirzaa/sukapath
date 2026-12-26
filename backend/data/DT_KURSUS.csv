@@ -1,0 +1,16 @@
+id_kursus,nama_kursus,platform,peminatan,topik,tipe_akses,harga_rp,durasi_jam,rating,link_kursus,terakhir_diperbarui
+KRS-001,Python untuk Machine Learning & Data Science,Udemy,Sistem Cerdas,Machine Learning,Berbayar,129000,18.5,4.8,https://www.udemy.com/course/python-machine-learning-data-science/,2026-12-20
+KRS-002,Deep Learning Specialization: Neural Networks,Coursera,Sistem Cerdas,Deep Learning,Berbayar,155000,24.0,4.9,https://www.coursera.org/specializations/deep-learning,2026-12-26
+KRS-003,Pengantar Kecerdasan Buatan & NLP,Coursera,Sistem Cerdas,Natural Language Processing,Gratis,0,5.5,4.6,https://www.coursera.org/learn/intro-ai-nlp,2026-12-15
+KRS-004,Computer Vision Dasar dengan OpenCV,Skill Academy,Sistem Cerdas,Computer Vision,Berbayar,99000,7.5,4.7,https://skillacademy.com/course/computer-vision-opencv,2026-12-10
+KRS-005,Clean Code & Design Pattern Modern,Udemy,RPL,Arsitektur Perangkat Lunak,Berbayar,149000,9.0,4.6,https://www.udemy.com/course/clean-code-design-pattern-modern/,2026-12-18
+KRS-006,Full-Stack Web React & FastAPI dari Nol,Udemy,RPL,Pengembangan Web,Berbayar,229000,28.5,4.9,https://www.udemy.com/course/fullstack-react-fastapi/,2026-12-22
+KRS-007,"Dasar Git, GitHub & CI/CD untuk Pemula",Skill Academy,RPL,DevOps & CI/CD,Gratis,0,2.0,4.8,https://skillacademy.com/course/git-github-cicd-pemula,2026-12-08
+KRS-008,Automated Testing & Quality Assurance,Coursera,RPL,Pengujian Perangkat Lunak,Berbayar,350000,14.0,4.5,https://www.coursera.org/learn/automated-testing-qa,2026-11-30
+KRS-009,Perancangan Basis Data & SQL Lanjutan,Udemy,Sistem Informasi,Basis Data,Berbayar,75000,6.0,4.9,https://www.udemy.com/course/basis-data-sql-lanjutan/,2026-12-21
+KRS-010,Analisis & Visualisasi Data Bisnis dengan BI,Skill Academy,Sistem Informasi,Business Intelligence,Berbayar,189000,8.5,4.6,https://skillacademy.com/course/visualisasi-data-bi,2026-12-12
+KRS-011,Manajemen Proyek IT & Agile Scrum,Coursera,Sistem Informasi,Manajemen Proyek TI,Gratis,0,4.5,4.3,https://www.coursera.org/learn/agile-scrum-pm,2026-12-05
+KRS-012,UI/UX Design untuk Sistem Informasi Kampus,Skill Academy,Sistem Informasi,UI/UX Design,Berbayar,115000,5.0,4.8,https://skillacademy.com/course/ui-ux-sistem-informasi,2026-12-19
+KRS-013,Fundamental Jaringan Komputer & TCP/IP,Skill Academy,Jaringan,Jaringan Komputer,Gratis,0,1.5,4.9,https://skillacademy.com/course/fundamental-jaringan-tcp-ip,2026-12-24
+KRS-014,Keamanan Siber & Ethical Hacking Dasar,Udemy,Jaringan,Keamanan Jaringan,Berbayar,275000,31.0,4.4,https://www.udemy.com/course/keamanan-siber-ethical-hacking/,2026-12-14
+KRS-015,Cloud Infrastructure & Linux Administration,Coursera,Jaringan,Cloud Computing,Berbayar,420000,42.0,3.9,https://www.coursera.org/learn/cloud-linux-admin,2026-12-02
