@@ -5,7 +5,9 @@ import FilterPanel from "./components/FilterPanel";
 import ResultTable from "./components/ResultTable";
 import CompareModal from "./components/CompareModal";
 import AdminPage from "./components/AdminPage";
-import uinBg from "./assets/uin-suka.jpg";
+import BackgroundSlideshow, {
+  SLIDE_LABELS,
+} from "./components/BackgroundSlideshow";
 import { compareSearchResults, searchRecommendations } from "./services/api";
 
 const DEFAULT_FILTERS = {
@@ -36,6 +38,7 @@ export default function App() {
   const [compareOpen, setCompareOpen] = useState(false);
   const [compareData, setCompareData] = useState(null);
   const [comparing, setComparing] = useState(false);
+  const [bgIndex, setBgIndex] = useState(0);
 
   const buildPayload = (currentFilters, includeZero) => ({
     tipe_akses: currentFilters.tipe_akses,
@@ -110,19 +113,8 @@ export default function App() {
 
   return (
     <div className="relative flex min-h-screen flex-col">
-      {/* Background Foto UIN Sunan Kalijaga dengan overlay hijau muda transparan */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
-      >
-        <img
-          src={uinBg}
-          alt=""
-          className="h-full w-full scale-[1.01] object-cover object-[70%_center]"
-        />
-        <div className="absolute inset-0 bg-gradient-to-br from-[#1C7856]/60 via-[#2E956E]/45 to-[#166347]/65" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_45%_at_18%_18%,rgba(11,53,39,0.55),transparent_70%)]" />
-      </div>
+      {/* Slideshow Background 4 Foto UIN Sunan Kalijaga (ganti tiap 6 detik) */}
+      <BackgroundSlideshow activeIndex={bgIndex} onChangeIndex={setBgIndex} />
 
       <Navbar activePage={activePage} onNavigate={handleNavigate} />
 
@@ -181,11 +173,42 @@ export default function App() {
       </main>
 
       <footer className="mt-12 border-t border-white/25 bg-[#165A41]/75 backdrop-blur-sm">
-        <div className="mx-auto flex max-w-[1320px] flex-col items-center justify-between gap-2 px-5 py-5 text-xs text-white/90 sm:flex-row sm:px-8 lg:px-10">
+        <div className="mx-auto flex max-w-[1320px] flex-col items-center justify-between gap-3 px-5 py-5 text-xs text-white/90 sm:flex-row sm:px-8 lg:px-10">
           <p className="font-semibold text-white">
             SukaPath — Sistem Rekomendasi Kursus Online
           </p>
-          <p>Program Studi Informatika · UIN Sunan Kalijaga Yogyakarta</p>
+          <div className="flex items-center gap-4">
+            {/* Indikator halus slideshow background UIN */}
+            <div
+              className="flex items-center gap-1.5"
+              role="group"
+              aria-label="Pilih foto latar kampus"
+            >
+              {SLIDE_LABELS.map((label, idx) => {
+                const active = idx === bgIndex;
+                return (
+                  <button
+                    key={label}
+                    type="button"
+                    title={label}
+                    aria-label={`Tampilkan foto: ${label}`}
+                    onClick={() => setBgIndex(idx)}
+                    className={`h-1.5 rounded-full transition-all duration-300 ${
+                      active
+                        ? "w-5 bg-[#F5D073]"
+                        : "w-1.5 bg-white/45 hover:bg-white/80"
+                    }`}
+                  />
+                );
+              })}
+            </div>
+            <p className="hidden sm:block">
+              Program Studi Informatika · UIN Sunan Kalijaga Yogyakarta
+            </p>
+          </div>
+          <p className="sm:hidden">
+            Program Studi Informatika · UIN Sunan Kalijaga Yogyakarta
+          </p>
         </div>
       </footer>
 

@@ -25,6 +25,13 @@
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  img[class*="will-change-"] {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
 /* Scrollbar halus & selaras palet sage */
 .custom-scrollbar::-webkit-scrollbar {
   height: 7px;
