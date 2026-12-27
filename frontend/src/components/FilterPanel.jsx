@@ -97,7 +97,7 @@ export default function FilterPanel({
   return (
     <form
       onSubmit={handleSubmit}
-      className="rounded-2xl border border-sage-200/80 bg-white p-6 shadow-soft sm:p-8"
+      className="rounded-2xl border border-white/70 bg-white/[0.97] p-6 shadow-[0_14px_40px_-14px_rgba(6,31,23,0.45)] backdrop-blur-sm sm:p-8"
     >
       {/* Baris 1: Filter Dasar */}
       <div>

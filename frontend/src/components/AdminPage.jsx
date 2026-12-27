@@ -1,6 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
 import {
-  Lock,
   LogOut,
   Plus,
   Pencil,
@@ -13,6 +12,7 @@ import {
   AlertCircle,
   BookMarked,
 } from "lucide-react";
+import logoImg from "../assets/sukapath-logo.png";
 import {
   adminLogin,
   createCourse,
@@ -261,7 +261,7 @@ export default function AdminPage() {
 
   if (checkingSession) {
     return (
-      <div className="mx-auto max-w-md px-5 py-24 text-center text-sm text-ink-muted">
+      <div className="mx-auto max-w-md px-5 py-24 text-center text-sm font-medium text-white/90">
         Memeriksa sesi admin...
       </div>
     );
@@ -271,11 +271,13 @@ export default function AdminPage() {
   if (!token) {
     return (
       <div className="mx-auto flex max-w-md flex-col justify-center px-5 py-16 sm:py-24">
-        <div className="rounded-2xl border border-sage-200/80 bg-white p-7 shadow-soft sm:p-9">
+        <div className="rounded-2xl border border-white/70 bg-white/[0.97] p-7 shadow-[0_18px_46px_-14px_rgba(6,31,23,0.5)] backdrop-blur-sm sm:p-9">
           <div className="mb-7 text-center">
-            <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-600 text-white shadow-sm">
-              <Lock className="h-5 w-5" />
-            </div>
+            <img
+              src={logoImg}
+              alt="Logo SukaPath"
+              className="mx-auto mb-3.5 h-16 w-16 object-contain"
+            />
             <h1 className="text-xl font-bold text-ink">Login Admin SukaPath</h1>
             <p className="mt-1.5 text-sm text-ink-secondary">
               Masuk untuk mengelola katalog kursus DT_KURSUS.
@@ -361,7 +363,7 @@ export default function AdminPage() {
   return (
     <div className="mx-auto max-w-[1320px] space-y-7 px-5 py-9 sm:px-8 lg:px-10">
       {/* Header Dashboard */}
-      <div className="flex flex-col gap-5 rounded-2xl border border-sage-200/80 bg-white p-6 shadow-soft sm:flex-row sm:items-center sm:justify-between sm:p-7">
+      <div className="flex flex-col gap-5 rounded-2xl border border-white/70 bg-white/[0.97] p-6 shadow-[0_14px_40px_-14px_rgba(6,31,23,0.45)] backdrop-blur-sm sm:flex-row sm:items-center sm:justify-between sm:p-7">
         <div className="flex items-center gap-3.5">
           <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-50 text-brand-700">
             <BookMarked className="h-5 w-5" strokeWidth={1.8} />
@@ -399,19 +401,19 @@ export default function AdminPage() {
 
       {/* Kartu Statistik */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-        <div className="rounded-xl border border-sage-200/80 bg-white p-5 shadow-card">
+        <div className="rounded-xl border border-white/70 bg-white/[0.97] p-5 shadow-[0_10px_28px_-12px_rgba(6,31,23,0.4)]">
           <p className="text-xs font-medium text-ink-muted">Total Kursus</p>
           <p className="mt-1.5 text-2xl font-bold tabular-nums text-ink">
             {stats.total}
           </p>
         </div>
-        <div className="rounded-xl border border-brand-200/80 bg-brand-50/70 p-5 shadow-card">
+        <div className="rounded-xl border border-brand-200/80 bg-brand-50/[0.96] p-5 shadow-[0_10px_28px_-12px_rgba(6,31,23,0.4)]">
           <p className="text-xs font-medium text-brand-700">Kursus Gratis</p>
           <p className="mt-1.5 text-2xl font-bold tabular-nums text-brand-900">
             {stats.gratis}
           </p>
         </div>
-        <div className="rounded-xl border border-sage-200/80 bg-sage-50/80 p-5 shadow-card">
+        <div className="rounded-xl border border-white/70 bg-sage-50/[0.96] p-5 shadow-[0_10px_28px_-12px_rgba(6,31,23,0.4)]">
           <p className="text-xs font-medium text-ink-secondary">
             Kursus Berbayar
           </p>
@@ -449,7 +451,7 @@ export default function AdminPage() {
       )}
 
       {/* Tabel Data */}
-      <div className="overflow-hidden rounded-2xl border border-sage-200/80 bg-white shadow-soft">
+      <div className="overflow-hidden rounded-2xl border border-white/70 bg-white/[0.97] shadow-[0_14px_40px_-14px_rgba(6,31,23,0.45)] backdrop-blur-sm">
         <div className="flex flex-col gap-3.5 border-b border-sage-100 px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-sm font-semibold text-ink">
             Daftar Kursus{" "}

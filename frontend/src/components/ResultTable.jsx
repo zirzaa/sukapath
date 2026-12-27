@@ -111,7 +111,7 @@ export default function ResultTable({
   loading,
 }) {
   return (
-    <section className="overflow-hidden rounded-2xl border border-sage-200/80 bg-white shadow-soft">
+    <section className="overflow-hidden rounded-2xl border border-white/70 bg-white/[0.97] shadow-[0_14px_40px_-14px_rgba(6,31,23,0.45)] backdrop-blur-sm">
       {/* Header Ringkasan */}
       <div className="flex flex-col gap-4 border-b border-sage-100 px-6 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-8">
         <div className="flex items-center gap-3.5">

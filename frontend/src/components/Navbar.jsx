@@ -1,24 +1,27 @@
 import React from "react";
-import { Compass, ShieldCheck, ArrowLeft } from "lucide-react";
+import { ShieldCheck, ArrowLeft } from "lucide-react";
+import logoImg from "../assets/sukapath-logo.png";
 
 export default function Navbar({ activePage, onNavigate }) {
   const isAdmin = activePage === "admin";
 
   return (
-    <header className="sticky top-0 z-30 border-b border-sage-200/80 bg-white/85 backdrop-blur-md">
-      <div className="mx-auto flex max-w-[1320px] items-center justify-between px-5 py-4 sm:px-8 lg:px-10">
+    <header className="sticky top-0 z-30 border-b border-white/60 bg-white/95 shadow-[0_2px_18px_-8px_rgba(7,31,23,0.35)] backdrop-blur-md">
+      <div className="mx-auto flex max-w-[1320px] items-center justify-between px-5 py-3.5 sm:px-8 lg:px-10">
         <button
           type="button"
           onClick={() => onNavigate("home")}
           className="group flex items-center gap-3.5 text-left focus:outline-none"
         >
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-600 text-white shadow-sm transition-colors duration-200 group-hover:bg-brand-700">
-            <Compass className="h-5 w-5" strokeWidth={2} />
-          </div>
+          <img
+            src={logoImg}
+            alt="Logo SukaPath"
+            className="h-11 w-11 shrink-0 object-contain transition-transform duration-200 group-hover:scale-105"
+          />
           <div className="leading-tight">
             <div className="flex items-center gap-2.5">
-              <span className="text-[19px] font-bold tracking-tight text-ink">
-                Suka<span className="text-brand-600">Path</span>
+              <span className="text-[20px] font-bold tracking-tight text-brand-800">
+                Suka<span className="text-gold-700">Path</span>
               </span>
               <span className="hidden h-4 w-px bg-sage-200 sm:inline-block" />
               <span className="hidden text-xs font-medium text-ink-muted sm:inline-block">

@@ -5,6 +5,7 @@ import FilterPanel from "./components/FilterPanel";
 import ResultTable from "./components/ResultTable";
 import CompareModal from "./components/CompareModal";
 import AdminPage from "./components/AdminPage";
+import uinBg from "./assets/uin-suka.jpg";
 import { compareSearchResults, searchRecommendations } from "./services/api";
 
 const DEFAULT_FILTERS = {
@@ -108,7 +109,21 @@ export default function App() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col">
+    <div className="relative flex min-h-screen flex-col">
+      {/* Background Foto UIN Sunan Kalijaga dengan overlay hijau muda transparan */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
+      >
+        <img
+          src={uinBg}
+          alt=""
+          className="h-full w-full scale-[1.01] object-cover object-[70%_center]"
+        />
+        <div className="absolute inset-0 bg-gradient-to-br from-[#1C7856]/60 via-[#2E956E]/45 to-[#166347]/65" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_45%_at_18%_18%,rgba(11,53,39,0.55),transparent_70%)]" />
+      </div>
+
       <Navbar activePage={activePage} onNavigate={handleNavigate} />
 
       <main className="flex-1">
@@ -116,17 +131,17 @@ export default function App() {
           <AdminPage />
         ) : (
           <div className="mx-auto max-w-[1320px] space-y-8 px-5 py-9 sm:space-y-10 sm:px-8 sm:py-12 lg:px-10">
-            {/* Hero Ringkas & Lapang */}
+            {/* Hero Ringkas & Lapang dengan kontras tinggi di atas background hijau muda */}
             <section className="max-w-3xl space-y-3.5 text-center sm:text-left">
-              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-600">
+              <span className="inline-flex items-center rounded-full bg-[#0F4934]/55 px-3.5 py-1 text-xs font-semibold tracking-wide text-[#F9E7B2] ring-1 ring-inset ring-white/30 backdrop-blur-sm">
                 Informatika · UIN Sunan Kalijaga
-              </p>
-              <h1 className="text-3xl font-bold leading-[1.2] tracking-tight text-ink sm:text-[2.25rem]">
+              </span>
+              <h1 className="text-3xl font-bold leading-[1.2] tracking-tight text-white drop-shadow-[0_2px_10px_rgba(7,31,23,0.5)] sm:text-[2.3rem]">
                 Temukan kursus online yang{" "}
-                <span className="text-brand-600">paling cocok</span> untuk
+                <span className="text-[#F5D073]">paling cocok</span> untuk
                 peminatanmu
               </h1>
-              <p className="max-w-2xl text-sm leading-relaxed text-ink-secondary sm:text-[15px]">
+              <p className="max-w-2xl text-sm leading-relaxed text-white/95 drop-shadow-[0_1px_6px_rgba(7,31,23,0.45)] sm:text-[15px]">
                 Atur peminatan, tipe akses, dan preferensi belajarmu dari Udemy,
                 Coursera, maupun Skill Academy. Setiap hasil langsung diurutkan
                 berdasarkan Skor Kecocokan tertinggi.
@@ -146,7 +161,7 @@ export default function App() {
 
             {/* Pesan Error */}
             {error && (
-              <div className="flex items-start gap-2.5 rounded-xl border border-red-200 bg-red-50 px-4 py-3.5 text-sm font-medium text-red-700">
+              <div className="flex items-start gap-2.5 rounded-xl border border-red-200 bg-white/95 px-4 py-3.5 text-sm font-medium text-red-700 shadow-card">
                 <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" />
                 <span>{error}</span>
               </div>
@@ -165,9 +180,9 @@ export default function App() {
         )}
       </main>
 
-      <footer className="mt-12 border-t border-sage-200/80 bg-white/70">
-        <div className="mx-auto flex max-w-[1320px] flex-col items-center justify-between gap-2 px-5 py-5 text-xs text-ink-muted sm:flex-row sm:px-8 lg:px-10">
-          <p className="font-semibold text-ink-secondary">
+      <footer className="mt-12 border-t border-white/25 bg-[#165A41]/75 backdrop-blur-sm">
+        <div className="mx-auto flex max-w-[1320px] flex-col items-center justify-between gap-2 px-5 py-5 text-xs text-white/90 sm:flex-row sm:px-8 lg:px-10">
+          <p className="font-semibold text-white">
             SukaPath — Sistem Rekomendasi Kursus Online
           </p>
           <p>Program Studi Informatika · UIN Sunan Kalijaga Yogyakarta</p>

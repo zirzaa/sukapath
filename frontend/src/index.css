@@ -12,13 +12,7 @@
 
   body {
     font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
-    background-color: #f6f9f7;
-    background-image: radial-gradient(
-      ellipse 70% 42% at 50% -12%,
-      rgba(29, 102, 75, 0.09),
-      rgba(246, 249, 247, 0)
-    );
-    background-repeat: no-repeat;
+    background-color: #1c7856;
     color: #172520;
     min-height: 100vh;
   }
