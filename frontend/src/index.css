@@ -5,35 +5,48 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 
   body {
-    font-family: "Plus Jakarta Sans", Inter, system-ui, sans-serif;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    background-color: #f6f9f7;
     background-image: radial-gradient(
-      ellipse 80% 50% at 50% -20%,
-      rgba(16, 185, 129, 0.1),
-      rgba(248, 250, 252, 0)
+      ellipse 70% 42% at 50% -12%,
+      rgba(29, 102, 75, 0.09),
+      rgba(246, 249, 247, 0)
     );
+    background-repeat: no-repeat;
+    color: #172520;
     min-height: 100vh;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font-family: inherit;
   }
 }
 
-/* Scrollbar halus untuk tabel responsif */
+/* Scrollbar halus & selaras palet sage */
 .custom-scrollbar::-webkit-scrollbar {
   height: 7px;
   width: 7px;
 }
 
 .custom-scrollbar::-webkit-scrollbar-track {
-  background: #f1f5f9;
+  background: #edf3ef;
   border-radius: 9999px;
 }
 
 .custom-scrollbar::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
+  background: #c2d4ca;
   border-radius: 9999px;
 }
 
 .custom-scrollbar::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
+  background: #98b4a5;
 }

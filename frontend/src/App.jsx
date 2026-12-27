@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useState } from "react";
-import { AlertCircle, GraduationCap } from "lucide-react";
+import { AlertCircle } from "lucide-react";
 import Navbar from "./components/Navbar";
 import FilterPanel from "./components/FilterPanel";
 import ResultTable from "./components/ResultTable";
@@ -115,22 +115,21 @@ export default function App() {
         {activePage === "admin" ? (
           <AdminPage />
         ) : (
-          <div className="mx-auto max-w-7xl space-y-6 px-4 py-7 sm:px-6 sm:py-9 lg:px-8">
-            {/* Hero Ringkas */}
-            <section className="space-y-2.5 text-center sm:text-left">
-              <div className="inline-flex items-center gap-2 rounded-full bg-brand-50 px-3 py-1 text-xs font-semibold text-brand-700 ring-1 ring-inset ring-brand-600/20">
-                <GraduationCap className="h-3.5 w-3.5" />
-                <span>Khusus Mahasiswa Informatika UIN Sunan Kalijaga</span>
-              </div>
-              <h1 className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl lg:text-4xl">
-                Temukan Kursus Online{" "}
-                <span className="text-brand-600">Paling Cocok</span> untuk
-                Peminatanmu
+          <div className="mx-auto max-w-[1320px] space-y-8 px-5 py-9 sm:space-y-10 sm:px-8 sm:py-12 lg:px-10">
+            {/* Hero Ringkas & Lapang */}
+            <section className="max-w-3xl space-y-3.5 text-center sm:text-left">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-600">
+                Informatika · UIN Sunan Kalijaga
+              </p>
+              <h1 className="text-3xl font-bold leading-[1.2] tracking-tight text-ink sm:text-[2.25rem]">
+                Temukan kursus online yang{" "}
+                <span className="text-brand-600">paling cocok</span> untuk
+                peminatanmu
               </h1>
-              <p className="max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base">
-                Pilih peminatan, tipe akses, dan preferensi belajarmu dari Udemy,
-                Coursera, serta Skill Academy — kami urutkan berdasarkan Skor
-                Kecocokan terbaik.
+              <p className="max-w-2xl text-sm leading-relaxed text-ink-secondary sm:text-[15px]">
+                Atur peminatan, tipe akses, dan preferensi belajarmu dari Udemy,
+                Coursera, maupun Skill Academy. Setiap hasil langsung diurutkan
+                berdasarkan Skor Kecocokan tertinggi.
               </p>
             </section>
 
@@ -147,7 +146,7 @@ export default function App() {
 
             {/* Pesan Error */}
             {error && (
-              <div className="flex items-start gap-2.5 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm font-medium text-red-700">
+              <div className="flex items-start gap-2.5 rounded-xl border border-red-200 bg-red-50 px-4 py-3.5 text-sm font-medium text-red-700">
                 <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" />
                 <span>{error}</span>
               </div>
@@ -166,9 +165,9 @@ export default function App() {
         )}
       </main>
 
-      <footer className="mt-8 border-t border-slate-200/80 bg-white/70">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-4 text-xs text-slate-500 sm:flex-row sm:px-6 lg:px-8">
-          <p className="font-semibold text-slate-700">
+      <footer className="mt-12 border-t border-sage-200/80 bg-white/70">
+        <div className="mx-auto flex max-w-[1320px] flex-col items-center justify-between gap-2 px-5 py-5 text-xs text-ink-muted sm:flex-row sm:px-8 lg:px-10">
+          <p className="font-semibold text-ink-secondary">
             SukaPath — Sistem Rekomendasi Kursus Online
           </p>
           <p>Program Studi Informatika · UIN Sunan Kalijaga Yogyakarta</p>
