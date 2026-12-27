@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from "react";
-import uin1 from "../assets/uin-1.jpg";
 import uin2 from "../assets/uin-2.jpg";
 import uin3 from "../assets/uin-3.jpg";
 import uin4 from "../assets/uin-4.jpg";
@@ -7,11 +6,6 @@ import uin4 from "../assets/uin-4.jpg";
 const INTERVAL_MS = 6000;
 
 const SLIDES = [
-  {
-    src: uin1,
-    position: "object-[70%_center]",
-    label: "Tugu & Gedung UIN Sunan Kalijaga",
-  },
   {
     src: uin2,
     position: "object-center",
