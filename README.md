@@ -202,3 +202,13 @@ npm run build
 | `Q2` | Singkat atau Rating Tinggi | `max(μ_Singkat, μ_SangatBagus)` |
 | `Q3` | Murah, Singkat / Rating Tinggi | `min(μ_Murah, max(μ_Singkat, μ_SangatBagus))` |
 | `CUSTOM` | Kustom | Kombinasi pilihan `Harga` / `Durasi` / `Rating` dengan `DAN` (`min`) atau `ATAU` (`max`) |
+
+
+
+## 6. Akses Online Aplikasi
+
+Akses Aplikasi di sini!
+backend: https://zirzaa.pythonanywhere.com/ // https://zirzaa.pythonanywhere.com/docs
+front end: https://sukapath.vercel.app/
+
+akses: https://sukapath.vercel.app/
